@@ -1,16 +1,12 @@
-## Hi there 👋
+🕺 Full-time fullstack Developer
 
-<!--
-**arthurlls/arthurlls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Langs:
+TypeScript, Lua
+⭐ Skills:
+Git and Git flow
+Front-End Development (HTML, CSS, React)
+Back-End Developement (Node, TypeScript, Lua)
+DevOps (Docker, Kubernetes)
+📀 Frameworks, DataBases, services and Softwares:
+Databases: MySQL, SQLite, MongoDB
+Services: Oracle, Azure, oauth2
